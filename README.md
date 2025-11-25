@@ -1,12 +1,8 @@
-<<<<<<< HEAD
 # Karesz kijut III.
-=======
-# Karesz kijut II.
->>>>>>> bf077f0c35d63caec8107c8572e3b4cfdbed3e52
 Karesz álljon ki a pálya szélére és szívjon egy kis friss levegőt! Ha elér a pálya szélére, 
 akkor mondjon valamit, ami tartalmazza azt a stringet, hogy "Milyen szép a kilátás!"
 
-A pálya széle véletlenszerűen van elhelyezve a pálya sarkaiban úgy, hogy Karesz még pont kiférjen.
+A pálya széle véletlenszerűen van valahol a pálya oldalán úgy, hogy Karesz még pont kiférjen.
 Karesz kezdeti pozíciója és iránya is véletlenszerű. 
 
 Ebben a feladatban **nem lehet ultrahang szenzorokat használni!**
